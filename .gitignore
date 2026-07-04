@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Security & Environment Variables (NEVER commit your API keys!)
+.env
+.env.*
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Generated Output Documents (Ignore .docx files, but keep the folder)
+outputs/*.docx
+!outputs/.gitkeep
+
+# IDE & OS Files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
